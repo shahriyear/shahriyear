@@ -12,7 +12,7 @@
 
 ## 👨‍💻 About Me
 
-Senior Backend Engineer with **7+ years of experience** designing and scaling **fintech and payment infrastructure systems**.
+Senior Backend Engineer with **8+ years of experience** designing and scaling **fintech and payment infrastructure systems**.
 
 I specialize in building:
 - High-scale payment processing systems
